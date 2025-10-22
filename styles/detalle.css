@@ -1,0 +1,123 @@
+.cabeza{
+    text-align: center;
+    margin: 0%;
+    display: flex;
+    justify-content: space-between;
+    .izq{
+        .latina{
+            color: white;
+        }
+        transform: translateX(75%);
+        .lis1{
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+        .f1{
+            color: slategray;
+            text-decoration: none;
+        }
+        .f1:hover{
+            color: rgb(18, 66, 121);
+            text-decoration: none;
+        }
+    }
+    .der{
+        transform: translate(-100%, -25%);
+        display: flex;
+        gap: 20px;
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+    .f2{
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+        background: #0A66C2;
+        color: #dce7f5
+    }
+    .f2:hover{
+        background-color: #3b6da0;
+    }
+}
+.senior{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    transform: translateX(-20%);
+    .emp{
+        color: #3b6da0;
+    }
+    .inge{
+        color: white;
+    }
+}
+.lash{
+    ul{
+        font-size: 35px;
+        justify-content: center;
+        list-style: none;
+        display: flex;
+        gap: 450px;
+        .texto{font-size: 20px;}
+    }
+    button{
+        transform: translateX(-90%);
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+        background: #0A66C2;
+        color: #dce7f5
+    }
+    button:hover{
+        background-color: #3b6da0;
+    }
+}
+.amonio{
+    ul{
+        list-style: none;
+    }
+    .litio{
+        transform: translateX(21.5%);
+        .subt{
+            color: white;
+            font-size: 30px;
+        }
+        .subt1{
+            color: rgb(153, 187, 214);
+            font-size: 18px;
+        }
+    }
+}
+.pie{
+    justify-content: center;
+    display: flex;
+    transform: translateX(20%);
+    button{
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+        background: #0A66C2;
+        color: #dce7f5
+    }
+    button:hover{
+        background-color: #3b6da0;
+    }
+}

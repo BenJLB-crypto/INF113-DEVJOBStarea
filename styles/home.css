@@ -1,0 +1,233 @@
+.cabeza{
+    text-align: center;
+    margin: 0%;
+    display: flex;
+    justify-content: space-between;
+    .izq{
+        .lis1{
+            display: flex;
+            list-style: none;
+        }
+        .izq1{color: rgb(18, 66, 121);}
+        .izq2{color: white;}
+    }
+    .cen{
+        .lis2{
+            display: inline-flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+        .f1{
+            color: slategray;
+            text-decoration: none;
+        }
+        .f1:hover{
+            color: rgb(18, 66, 121);
+            text-decoration: none;
+        }
+    }
+    .der{
+        display: flex;
+        gap: 20px;
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+    .f2{
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+        background: #0A66C2;
+        color: #dce7f5
+    }
+    .f2:hover{
+        background-color: #3b6da0;
+    }
+    .f2-1{
+        padding: 10px 10px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+        background-color: #2c3e50;
+        color: white;
+    }
+    .f2-1:hover{
+        background-color: #8695a3;
+    }  
+}
+.hero{
+    position: relative;
+    height: 50vh;
+    overflow: hidden;
+    .image{
+        position: absolute;
+        inset: 0;
+        background-image: url(https://www.deazy.com/hubfs/remote%20team%20meeting.png);
+        background-size: cover;
+        background-position: center;
+        opacity: 0.3; /* ← Ajusta la transparencia */
+        z-index: 1;
+    }
+    .cont{
+        position: relative;
+        z-index: 2;
+        color: white;
+        padding: 40px;
+    }
+    h1{
+        font-family: sans-serif;
+        font-size: 60px;
+        color: white;
+        text-align: center;
+    }
+    h3{
+        font-family: sans-serif;
+        text-align: center;
+        color: #5f7291;
+    }
+    h2{
+        text-align: center;
+        input{
+            font-family: sans-serif;
+            width: 20%;
+            color: white;
+            text-align: start;
+            font-size: 50px;
+            background-color: #1e293b;
+        }
+        button{
+            padding: 10px 10px;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+            background: #0A66C2;
+            color: #dce7f5
+        }
+        button:hover{
+            background-color: #2189da;
+        }
+    }
+}
+
+.beta{
+    padding: 60px;
+    .titulo{
+        font-size: 300%;
+        text-align: center;
+        color: white;
+    }
+    .lat{
+        font-size: 20px;
+        font-family: sans-serif;
+        text-align: center;
+        color: slategray;
+    }
+    .fcubo{
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        h5{
+            text-align: center;
+            color: white;
+        }
+        .lis4{
+            display: flex;
+            padding: 0%;
+            gap: 10rem;
+            list-style: none;
+        }
+        .cubo1{
+            text-align: left;
+            width: 320px;
+            height: auto;
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1.8rem 1.4rem;
+            border-radius: 10px;
+            h4{
+            color: white;
+            text-align: center;
+            }
+            h5{
+            color: slategray;
+            text-align: center;
+            }
+        }
+        .cubo2{
+            text-align: center;
+            width: 320px;
+            height: auto;
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1.8rem 1.4rem;
+            border-radius: 10px;
+            h4{
+                color: white;
+                text-align: center;
+            }
+            h5{
+                color: slategray;
+                text-align: center;
+            }
+        }
+        .cubo3{
+            text-align: right;
+            width: 320px;
+            height: 115px;
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1.8rem 1.4rem;
+            border-radius: 10px;
+            h4{
+                color: white;
+                text-align: center;
+            }
+            h5{
+                color: slategray;
+                text-align: center;
+            }
+        }
+    }
+}
+.pies{
+    color: slategray;
+    text-align: center;
+}
+@media screen and (max-width:768px){
+    .cabeza{
+        .lis2{
+            .f1{
+                display: none;
+            }
+        }
+        .cen{
+            flex-direction: column;
+            gap: 10px;
+        }
+        .der{
+            justify-content: center;
+        }
+    }
+    .beta{
+        .fcubo{
+            .lis4{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    }
+}
